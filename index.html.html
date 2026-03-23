@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cuộc đấu tranh quyền lực trong chính sách đối ngoại Hoa Kỳ</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Source+Serif+4:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap');
+
+  :root {
+    --ink: #1a1208;
+    --ink-light: #3d2e18;
+    --rule: #1a1208;
+    --bg: #f5f0e8;
+    --bg-warm: #ede6d3;
+    --accent: #8b1a1a;
+    --accent-light: #c0392b;
+    --column-gap: 2rem;
+    --body-size: 15px;
+    --lede-size: 18px;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'Source Serif 4', 'Libre Baskerville', Georgia, serif;
+    font-size: var(--body-size);
+    line-height: 1.7;
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem 4rem;
+  }
+
+  /* ── MASTHEAD ── */
+  .masthead {
+    text-align: center;
+    border-top: 4px solid var(--rule);
+    border-bottom: 1px solid var(--rule);
+    padding: 1.2rem 0 0.8rem;
+    margin-bottom: 0.4rem;
+  }
+  .pub-name {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    color: var(--ink-light);
+  }
+  .masthead-rule {
+    border: none;
+    border-top: 1px solid var(--rule);
+    margin: 0.5rem auto;
+    width: 80%;
+  }
+  .dateline-bar {
+    display: flex;
+    justify-content: space-between;
+    font-size: 10.5px;
+    letter-spacing: 0.08em;
+    font-family: 'Source Serif 4', serif;
+    color: var(--ink-light);
+    border-top: 1px solid var(--rule);
+    border-bottom: 3px double var(--rule);
+    padding: 0.35rem 0;
+    margin-top: 0.4rem;
+  }
+
+  /* ── HEADLINE BLOCK ── */
+  .headline-block {
+    text-align: center;
+    padding: 2rem 1rem 1.5rem;
+    border-bottom: 2px solid var(--rule);
+    margin-bottom: 1.8rem;
+  }
+  .kicker {
+    font-size: 10.5px;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    font-weight: 700;
+    color: var(--accent);
+    margin-bottom: 0.9rem;
+  }
+  h1 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(28px, 5vw, 46px);
+    font-weight: 900;
+    line-height: 1.1;
+    letter-spacing: -0.01em;
+    color: var(--ink);
+    margin-bottom: 1rem;
+  }
+  h1 em {
+    font-style: italic;
+    color: var(--accent);
+  }
+  .deck {
+    font-size: var(--lede-size);
+    font-style: italic;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-weight: 400;
+    color: var(--ink-light);
+    max-width: 640px;
+    margin: 0 auto 1.2rem;
+    line-height: 1.5;
+  }
+  .byline {
+    font-size: 10.5px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--ink-light);
+    border-top: 1px solid var(--rule);
+    padding-top: 0.7rem;
+  }
+  .byline span { color: var(--accent); font-weight: 700; }
+
+  /* ── BODY LAYOUT ── */
+  .body-wrap {
+    column-count: 2;
+    column-gap: var(--column-gap);
+    column-rule: 1px solid #c8b89a;
+  }
+
+  @media (max-width: 620px) {
+    .body-wrap { column-count: 1; }
+  }
+
+  /* ── DROP CAP ── */
+  .lede::first-letter {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 4.8em;
+    font-weight: 900;
+    float: left;
+    line-height: 0.78;
+    margin: 0.05em 0.1em 0 0;
+    color: var(--accent);
+    padding: 0.05em 0;
+  }
+
+  p { margin-bottom: 0.9em; text-align: justify; hyphens: auto; }
+
+  /* ── SECTION HEADERS ── */
+  .section-header {
+    column-span: all;
+    border-top: 3px solid var(--rule);
+    border-bottom: 1px solid var(--rule);
+    padding: 0.6rem 0;
+    margin: 2rem 0 1.4rem;
+    display: flex;
+    align-items: baseline;
+    gap: 1rem;
+  }
+  .section-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    color: var(--accent);
+    white-space: nowrap;
+    text-transform: uppercase;
+  }
+  .section-header h2 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(17px, 2.5vw, 22px);
+    font-weight: 700;
+    font-style: italic;
+    color: var(--ink);
+    line-height: 1.2;
+  }
+
+  /* ── PULL QUOTE ── */
+  .pull-quote {
+    column-span: all;
+    border-top: 3px solid var(--accent);
+    border-bottom: 3px solid var(--accent);
+    padding: 1.2rem 2rem;
+    margin: 1.8rem 0;
+    text-align: center;
+  }
+  .pull-quote blockquote {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(18px, 2.8vw, 24px);
+    font-style: italic;
+    font-weight: 400;
+    color: var(--accent);
+    line-height: 1.4;
+  }
+  .pull-quote cite {
+    display: block;
+    font-size: 10.5px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--ink-light);
+    margin-top: 0.7rem;
+    font-style: normal;
+  }
+
+  /* ── INSET BOX ── */
+  .inset-box {
+    background: var(--bg-warm);
+    border-left: 3px solid var(--accent);
+    padding: 1rem 1.2rem;
+    margin: 1.2rem 0;
+    break-inside: avoid;
+  }
+  .inset-box .box-label {
+    font-size: 9.5px;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    font-weight: 700;
+    color: var(--accent);
+    margin-bottom: 0.5rem;
+  }
+  .inset-box p { font-size: 13.5px; margin-bottom: 0.5em; }
+  .inset-box p:last-child { margin-bottom: 0; }
+
+  /* ── SUB-HEADER ── */
+  h3 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 16px;
+    font-weight: 700;
+    margin: 1.4em 0 0.5em;
+    color: var(--ink);
+    border-bottom: 1px solid #c8b89a;
+    padding-bottom: 0.2em;
+    break-after: avoid;
+  }
+
+  /* ── CONCLUSION ── */
+  .conclusion {
+    column-span: all;
+    border-top: 4px double var(--rule);
+    margin-top: 2.5rem;
+    padding-top: 1.5rem;
+  }
+  .conclusion h2 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 22px;
+    font-weight: 900;
+    text-align: center;
+    margin-bottom: 1.2rem;
+    letter-spacing: 0.05em;
+  }
+  .conclusion-body {
+    column-count: 2;
+    column-gap: var(--column-gap);
+    column-rule: 1px solid #c8b89a;
+  }
+  @media (max-width: 620px) {
+    .conclusion-body { column-count: 1; }
+  }
+
+  /* ── FOOTER ── */
+  .footer {
+    column-span: all;
+    border-top: 2px solid var(--rule);
+    padding-top: 1rem;
+    margin-top: 2.5rem;
+    font-size: 11.5px;
+    color: var(--ink-light);
+  }
+  .footer strong { font-weight: 700; color: var(--ink); }
+
+  /* ── ORNAMENT ── */
+  .ornament {
+    text-align: center;
+    color: var(--accent);
+    font-size: 20px;
+    margin: 1.5rem 0 0.5rem;
+    column-span: all;
+    letter-spacing: 0.5em;
+  }
+
+  .rule-thin {
+    border: none;
+    border-top: 1px solid #c8b89a;
+    margin: 1rem 0;
+  }
+
+  /* timeline table */
+  .timeline {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+    margin: 1rem 0;
+    break-inside: avoid;
+  }
+  .timeline th {
+    background: var(--ink);
+    color: var(--bg);
+    padding: 0.4rem 0.6rem;
+    text-align: left;
+    font-family: 'Source Serif 4', serif;
+    font-weight: 600;
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+  .timeline td {
+    padding: 0.4rem 0.6rem;
+    vertical-align: top;
+    border-bottom: 1px solid #c8b89a;
+  }
+  .timeline tr:nth-child(even) td { background: var(--bg-warm); }
+  .timeline .year { font-weight: 700; color: var(--accent); white-space: nowrap; }
+</style>
+</head>
+<body>
+
+<!-- MASTHEAD -->
+<div class="masthead">
+  <div class="pub-name">Tạp chí Quan hệ Quốc tế &amp; Chính sách Đối ngoại</div>
+  <hr class="masthead-rule">
+  <div class="dateline-bar">
+    <span>Hà Nội, tháng 3 năm 2026</span>
+    <span>Phân tích chuyên sâu · Số đặc biệt</span>
+    <span>Chính trị Hoa Kỳ</span>
+  </div>
+</div>
+
+<!-- HEADLINE -->
+<div class="headline-block">
+  <div class="kicker">Phân tích chính sách đối ngoại Hoa Kỳ</div>
+  <h1>Hành pháp <em>đấu</em> Lập pháp:<br>Ai thực sự làm chủ<br>chính sách đối ngoại Mỹ?</h1>
+  <p class="deck">Từ thỏa thuận hạt nhân Iran đến vụ bê bối Iran-Contra và Nghị quyết Vịnh Bắc Bộ — ba thập niên tranh giành quyền lực giữa Nhà Trắng và Đồi Capitol trong việc định hình tương lai nước Mỹ trên trường quốc tế.</p>
+  <div class="byline">Phân tích bởi <span>Bộ môn Nghiên cứu Hoa Kỳ</span> · Dựa trên tài liệu học thuật và hồ sơ Quốc hội</div>
+</div>
+
+<!-- BODY -->
+<div class="body-wrap">
+
+  <p class="lede">Trong hệ thống chính trị Hoa Kỳ, ít có lĩnh vực nào tồn tại sự giằng co dai dẳng như chính sách đối ngoại. Hiến pháp lập quốc cố ý phân chia quyền lực giữa Tổng thống và Quốc hội — nhưng hơn hai thế kỷ thực tiễn cho thấy ranh giới ấy không bao giờ thực sự rõ ràng, và cuộc đấu tranh chiếm lĩnh vùng tranh chấp ấy vẫn chưa có hồi kết.</p>
+
+  <p>Chính sách đối ngoại của một quốc gia, theo định nghĩa khoa học, là tập hợp các chiến lược và biện pháp mà quốc gia đó sử dụng trong tương tác với phần còn lại của thế giới — qua hợp tác, cạnh tranh, hay thậm chí xung đột — nhằm bảo vệ lợi ích quốc gia và đạt được các mục tiêu đã xác định. Đối với Hoa Kỳ, cường quốc hàng đầu thế giới, lĩnh vực này mang tầm quan trọng đặc biệt.</p>
+
+  <p>Nhưng câu hỏi quan trọng hơn không phải là chính sách đối ngoại là gì, mà là: <strong>ai quyết định nó?</strong> Và khi câu trả lời không rõ ràng, điều gì xảy ra?</p>
+
+  <!-- SECTION I -->
+  <div class="section-header">
+    <span class="section-num">Phần I</span>
+    <h2>Bộ máy và những người nắm quyền</h2>
+  </div>
+
+  <p>Quá trình hoạch định chính sách đối ngoại Hoa Kỳ, về lý thuyết, diễn ra theo một trình tự bài bản: xác định lợi ích quốc gia, phân tích vấn đề, xây dựng và đề xuất chính sách, triển khai, rồi đánh giá và điều chỉnh. Quá trình này được dẫn dắt từ hai phía — từ Tổng thống xuống và từ các cơ quan chuyên môn lên.</p>
+
+  <p>Trên thực tế, những lợi ích quốc gia cốt lõi của Mỹ được ghi nhận trong các Kế hoạch Chiến lược chính thức, bao gồm bảo vệ an ninh quốc gia, phát triển kinh tế, bảo vệ công dân, thúc đẩy dân chủ và giải quyết các thách thức toàn cầu. Trên cơ sở đó, các cơ quan hành pháp — Bộ Ngoại giao, Bộ Quốc phòng, Hội đồng An ninh Quốc gia — xây dựng và đề xuất chính sách; rồi Quốc hội thảo luận, điều trần và phê chuẩn; cuối cùng Tổng thống ký ban hành và giao hành pháp triển khai.</p>
+
+  <div class="inset-box">
+    <div class="box-label">Sơ đồ quy trình</div>
+    <p><strong>1.</strong> Xác định lợi ích quốc gia → <strong>2.</strong> Hành pháp soạn thảo chính sách → <strong>3.</strong> Quốc hội thảo luận &amp; điều trần → <strong>4.</strong> Tổng thống ký ban hành → <strong>5.</strong> Triển khai &amp; đánh giá</p>
+  </div>
+
+  <p>Sơ đồ trên đẹp về lý thuyết. Song thực tiễn lại phức tạp hơn nhiều, bởi cả hai nhánh quyền lực đều không bao giờ thực sự hài lòng với phần quyền lực mà Hiến pháp giao cho mình.</p>
+
+  <h3>Tổng thống — Người nắm trung tâm</h3>
+
+  <p>Theo Điều II Hiến pháp, Tổng thống có quyền đàm phán và ký kết các hiệp ước quốc tế — nhưng phải được Thượng viện phê chuẩn. Tổng thống là Tổng tư lệnh các lực lượng vũ trang — nhưng quyền tuyên chiến chính thức thuộc về Quốc hội. Tổng thống bổ nhiệm đại sứ và lãnh đạo toàn bộ bộ máy đối ngoại — nhưng ngân sách vẫn do Quốc hội kiểm soát.</p>
+
+  <p>Nghịch lý hiến định này — được trao quyền hành động nhưng bị ràng buộc bởi các điều kiện — là nguồn gốc của hầu hết mọi xung đột giữa hai nhánh trong suốt lịch sử Mỹ hiện đại.</p>
+
+  <h3>Hội đồng An ninh Quốc gia và các bộ ngành</h3>
+
+  <p>Hội đồng An ninh Quốc gia (NSC) đóng vai trò tư vấn tổng hợp, phối hợp hoạt động đối ngoại, quốc phòng và tình báo. Điểm đáng chú ý: thành viên NSC do Tổng thống tự lựa chọn, không cần sự phê chuẩn của Quốc hội — một lợi thế tổ chức đáng kể.</p>
+
+  <p>Bộ Ngoại giao, trên lý thuyết là cơ quan đối ngoại trung tâm, lại thường xuyên bị chỉ trích là phản ứng chậm và thiếu vai trò dẫn dắt. Tổng thống Kennedy từng ví Bộ này như "một bát thạch" — hàm ý sự mềm mỏng thiếu chính kiến. Bộ Quốc phòng thì ngược lại: bị phê phán vì quá ưu tiên sức mạnh quân sự trong mọi bài toán ngoại giao.</p>
+
+  <h3>Quốc hội — Đối trọng hay vật cản?</h3>
+
+  <p>Quốc hội tham gia hoạch định chính sách đối ngoại thông qua hai đòn bẩy chính: quyền phê chuẩn hiệp ước và quyền kiểm soát ngân sách. Nhà nghiên cứu James M. McCormick nhận định Quốc hội không chỉ là cơ quan lập pháp mà còn là diễn đàn tranh luận chính sách đối ngoại, góp phần cân bằng quyền lực trong toàn hệ thống.</p>
+
+  <p>Nhưng vai trò đó thường bị thực tiễn bào mòn. Mỗi nghị sĩ phải cân bằng giữa lý lẽ chính sách và áp lực cử tri, giữa lợi ích quốc gia và tính toán bầu cử. Kết quả là Quốc hội thường phản ứng sau khi sự việc đã xảy ra, hơn là chủ động định hình nó từ đầu.</p>
+
+  <!-- SECTION II -->
+  <div class="section-header">
+    <span class="section-num">Phần II</span>
+    <h2>Ba cuộc đối đầu định hình lịch sử</h2>
+  </div>
+
+  <p>Để hiểu rõ bản chất thực sự của cuộc tranh giành quyền lực này, không gì thuyết phục hơn là nhìn vào ba trường hợp cụ thể — ba lần mà Hiến pháp và thực tiễn va chạm trực tiếp, để lại những dấu ấn không thể xóa mờ trong lịch sử chính trị Hoa Kỳ.</p>
+
+</div><!-- end body-wrap -->
+
+<!-- PULL QUOTE -->
+<div class="pull-quote">
+  <blockquote>"Mặc dù Quốc hội có quyền lực đáng kể trên giấy tờ, trên thực tế họ thường ở thế bị động trước những quyết định mà hành pháp đã đưa ra."</blockquote>
+  <cite>Phân tích từ trường hợp JCPOA / INARA, 2015</cite>
+</div>
+
+<div class="body-wrap">
+
+  <h3>1. JCPOA &amp; INARA — Ai được phê chuẩn thỏa thuận hạt nhân Iran?</h3>
+
+  <p>Tháng 7 năm 2015, chính quyền Obama ký kết Kế hoạch Hành động Toàn diện Chung (JCPOA) với Iran — thỏa thuận theo đó Tehran cam kết thu hẹp đáng kể chương trình hạt nhân và cho phép thanh tra quốc tế, đổi lại là được dỡ bỏ các lệnh trừng phạt đã vắt kiệt nền kinh tế nước này.</p>
+
+  <p>Vấn đề nằm ở cách Obama lựa chọn xử lý thỏa thuận này: thay vì trình lên Thượng viện như một hiệp ước quốc tế — đòi hỏi hai phần ba số phiếu thông qua — ông coi nó là một thỏa thuận hành pháp, không cần phê chuẩn trước.</p>
+
+  <p>Quốc hội phản ứng mạnh. Để tái khẳng định vai trò của mình, Nghị viện thông qua Đạo luật Kiểm soát Thỏa thuận Hạt nhân Iran (INARA) — trao cho Quốc hội các công cụ chính thức để xem xét, trì hoãn và có thể ngăn chặn việc dỡ bỏ trừng phạt, vốn là đòn bẩy sống còn của JCPOA. INARA cũng thiết lập nghĩa vụ báo cáo định kỳ bắt buộc và cơ chế tái áp đặt trừng phạt nếu Iran vi phạm.</p>
+
+  <div class="inset-box">
+    <div class="box-label">Điểm mấu chốt</div>
+    <p>INARA không yêu cầu Quốc hội phê chuẩn để thỏa thuận có hiệu lực — nhưng đảm bảo rằng <em>việc vận hành thực tế</em> của thỏa thuận phụ thuộc vào sự chấp thuận của Quốc hội. Một phân biệt tinh tế, nhưng quan trọng.</p>
+  </div>
+
+  <p>Kết quả: JCPOA và INARA song song tồn tại — phản ánh một thực tế không thoải mái nhưng ổn định: hành pháp dẫn dắt, lập pháp kiểm soát phía sau. Khi Donald Trump rút Mỹ khỏi JCPOA năm 2018, không có công cụ pháp lý nào của Quốc hội đủ sức ngăn cản. Tính không bền vững của thỏa thuận hành pháp đã lộ rõ.</p>
+
+  <h3>2. Iran-Contra — Khi hành pháp tự cấp ngân sách cho chiến tranh bí mật</h3>
+
+  <p>Những năm 1980, trong bối cảnh Chiến tranh Lạnh, chính quyền Reagan muốn hỗ trợ lực lượng Contra — phe đối lập vũ trang tại Nicaragua — nhằm lật đổ chính phủ Sandinista thân Liên Xô. Quốc hội không đồng ý. Và Quốc hội có một vũ khí Hiến pháp: quyền kiểm soát ngân sách.</p>
+
+  <p>Năm 1984, Quốc hội thông qua Điều khoản sửa đổi Boland — cấm mọi cơ quan tình báo sử dụng ngân sách liên bang để hỗ trợ trực tiếp hay gián tiếp các hoạt động quân sự tại Nicaragua. Rõ ràng, dứt khoát, không có ngoại lệ.</p>
+
+  <p>Chính quyền Reagan đã phản ứng bằng một chuỗi hành động mà các nhà điều tra sau này gọi là sự "khinh thường luật pháp": chuyển dịch trách nhiệm điều phối từ CIA sang NSC — với lập luận rằng NSC không nằm trong phạm vi cấm của điều khoản Boland — rồi thiết lập mạng lưới tài chính bí mật mang tên "The Enterprise".</p>
+
+  <p>Nguồn tiền đến từ đâu? Hồ sơ điều tra sau này tiết lộ: khoảng 34 triệu USD được bí mật huy động từ Saudi Arabia, 10 triệu USD từ Brunei, và phần còn lại — trong cái mà cố vấn Oliver North gọi là "neat idea" (ý tưởng gọn gàng) — đến từ lợi nhuận của việc bán vũ khí bí mật cho Iran, quốc gia đang bị Mỹ áp đặt lệnh cấm vận.</p>
+
+  <p>Khi vụ việc bị phanh phui, sóng gió chính trị nổ ra. Các cuộc điều tra Quốc hội chỉ trích gay gắt. Công tố viên Lawrence Walsh truy tố nhiều quan chức. Nhưng kết thúc câu chuyện lại bộc lộ rõ giới hạn của cơ chế giải trình: các bản án quan trọng của North và Poindexter bị hủy do vấn đề miễn trừ làm nhân chứng; năm 1992, Tổng thống George H.W. Bush ân xá toàn bộ các quan chức liên quan, chấm dứt mọi nỗ lực thực thi pháp luật.</p>
+
+  <p>Di sản: Đạo luật Ủy quyền Tình báo 1991 siết chặt các yêu cầu báo cáo hoạt động bí mật. Nhưng Iran-Contra cũng thúc đẩy một học thuyết pháp lý nguy hiểm hơn — rằng Tổng thống có quyền hành động vượt lên các rào cản ngân sách trong tình huống an ninh quốc gia.</p>
+
+  <h3>3. Nghị quyết Vịnh Bắc Bộ &amp; War Powers Resolution — Cuộc chiến về quyền gây chiến</h3>
+
+  <p>Của tất cả các cuộc xung đột giữa hai nhánh quyền lực, không có gì căn bản hơn câu hỏi: ai có quyền đưa nước Mỹ vào chiến tranh?</p>
+
+  <p>Hiến pháp phân chia rõ ràng trên giấy tờ: Điều I trao cho Quốc hội quyền tuyên chiến; Điều II đặt Tổng thống vào vị trí Tổng Tư lệnh. Trong thực tiễn, sự phân chia này tạo ra một vùng xám khổng lồ — và thời đại hạt nhân càng làm vùng xám ấy rộng thêm, khi tốc độ của các mối đe dọa khiến quy trình nghị viện truyền thống gần như vô nghĩa.</p>
+
+  <p>Năm 1964, Tổng thống Lyndon Johnson viện dẫn các vụ tấn công tàu chiến Mỹ tại Vịnh Bắc Bộ để yêu cầu Quốc hội trao quyền hành động. Phản ứng là tức thì và áp đảo: 416–0 tại Hạ viện, 88–2 tại Thượng viện. Quốc hội trao cho Tổng thống quyền sử dụng "mọi biện pháp cần thiết" — không giới hạn thời gian, không giới hạn địa lý, không cần tuyên chiến chính thức.</p>
+
+</div><!-- end body-wrap -->
+
+<!-- SECOND PULL QUOTE -->
+<div class="pull-quote">
+  <blockquote>"Sự đồng ý của lập pháp mang tính hình thức nhiều hơn là kết quả của phán đoán thực sự độc lập."</blockquote>
+  <cite>Ủy ban Đối ngoại Thượng viện Hoa Kỳ, Điều tra lại sự kiện Vịnh Bắc Bộ, 1968</cite>
+</div>
+
+<div class="body-wrap">
+
+  <p>Bốn năm sau, khi Ủy ban Đối ngoại Thượng viện mở lại hồ sơ vụ việc, sự thật làm chấn động Capitol Hill: nhiều nghị sĩ đã bỏ phiếu năm 1964 dựa trên thông tin từ chính quyền Johnson — thông tin mà bản ghi nhớ điều tra 1968 phát hiện có những mâu thuẫn rõ ràng với hồ sơ của Bộ Quốc phòng. Quốc hội không bị lừa dối hoàn toàn — nhưng họ đã đồng ý mà không thực sự biết đầy đủ sự thật.</p>
+
+  <p>Phản ứng bắt đầu vào đầu thập niên 1970 với một loạt công cụ hậu kiểm: cấm dùng ngân sách đưa bộ binh vào Lào và Thái Lan, áp điều kiện thông báo trước cho Campuchia, và cuối cùng — đầu năm 1971 — chính thức bãi bỏ thẩm quyền đã trao qua Nghị quyết Vịnh Bắc Bộ.</p>
+
+  <p>Đỉnh điểm là <strong>War Powers Resolution 1973</strong> — được thông qua sau khi Nixon phủ quyết và Quốc hội bác bỏ phủ quyết đó. Văn bản lịch sử này thiết lập bốn ràng buộc cốt lõi: Tổng thống chỉ được triển khai quân trong ba trường hợp hợp hiến; phải báo cáo Quốc hội trong vòng 48 giờ; phải chấm dứt sử dụng lực lượng sau 60 ngày nếu không có sự cho phép của Quốc hội; và thẩm quyền tham chiến không thể suy diễn từ các đạo luật chung hay điều ước quốc tế mơ hồ.</p>
+
+  <div class="inset-box">
+    <div class="box-label">Dòng thời gian: từ ủy quyền đến thu hồi</div>
+    <table class="timeline">
+      <tr><th>Năm</th><th>Sự kiện</th><th>Kết quả</th></tr>
+      <tr><td class="year">1964</td><td>Nghị quyết Vịnh Bắc Bộ</td><td>Ủy quyền tuyệt đối cho hành pháp</td></tr>
+      <tr><td class="year">1968</td><td>Điều tra lại hồ sơ</td><td>Khủng hoảng niềm tin lập pháp</td></tr>
+      <tr><td class="year">1971</td><td>Bãi bỏ Nghị quyết Vịnh Bắc Bộ</td><td>Quốc hội thu hồi ủy quyền</td></tr>
+      <tr><td class="year">1973</td><td>War Powers Resolution</td><td>Thể chế hóa giới hạn 60 ngày</td></tr>
+      <tr><td class="year">1983</td><td>INS v. Chadha</td><td>Công cụ phủ quyết của QH suy yếu</td></tr>
+    </table>
+  </div>
+
+  <p>Nhưng WPR 1973 không chấm dứt cuộc tranh giành. Các Tổng thống kế tiếp nhiều lần triển khai lực lượng đơn phương và coi nhẹ ràng buộc của nghị quyết. Và năm 1983, phán quyết INS v. Chadha của Tòa án Tối cao đã làm lung lay một cơ chế chủ chốt của WPR — cơ chế cho phép Quốc hội yêu cầu rút quân bằng concurrent resolution mà không cần Tổng thống ký — khi tuyên bố hình thức này vi hiến. Quốc hội mất đi công cụ chặn đương nhiên, không phải vì hành pháp đánh bại họ, mà vì một phán quyết tư pháp.
+
+  </p>
+
+</div>
+
+<!-- CONCLUSION -->
+<div class="conclusion">
+  <h2>Kết luận: Cuộc đấu không có người chiến thắng</h2>
+  <div class="conclusion-body">
+    <p>Nhìn lại ba trường hợp — JCPOA, Iran-Contra và Vịnh Bắc Bộ — một mô hình quen thuộc lặp đi lặp lại: hành pháp hành động trước, lập pháp phản ứng sau. Tổng thống có lợi thế về tốc độ, thông tin và khả năng triển khai; Quốc hội có lợi thế về tính pháp lý và hợp danh dân chủ — nhưng lại chậm, phân tán và thường phụ thuộc vào thông tin do đối thủ kiểm soát.</p>
+
+    <p>Cuộc đấu tranh này không phải lỗi thiết kế của Hiến pháp — mà chính là ý định của những người lập quốc. Họ muốn tạo ra sự ma sát có kiểm soát, buộc hai nhánh phải thương lượng và giới hạn lẫn nhau. Nhưng trong thực tế, sự ma sát ấy đôi khi cho phép chiến tranh được tiến hành mà không cần tuyên chiến, tiền bí mật chảy mà không qua ngân khố, và cam kết quốc tế được ký mà không cần phê chuẩn.</p>
+
+    <p>Câu hỏi thực sự không phải là ai thắng hay ai thua — mà là: trong một hệ thống được thiết kế để không ai thắng hoàn toàn, ai là người bảo đảm rằng lợi ích của nhân dân Mỹ vẫn được bảo vệ? Câu trả lời, theo lịch sử, thường đến muộn hơn mong muốn — nhưng dù sao vẫn còn đến.</p>
+
+    <p>Và đó, chính là điều khiến nền dân chủ Mỹ, dù đầy bất cập, vẫn tiếp tục vận hành sau hơn hai thế kỷ.</p>
+  </div>
+</div>
+
+<div class="ornament">— ✦ —</div>
+
+<!-- FOOTER -->
+<div class="footer">
+  <strong>Nguồn tham khảo chính:</strong> GS.TS. Nguyễn Thái Yên Hương &amp; PGS.TS. Lê Đình Tĩnh, <em>Giáo trình Nghiên cứu Hoa Kỳ</em> (NXB ĐHQGHN, 2024); Ts. Vũ Dương Huân, <em>Hệ thống chính trị Mỹ</em> (NXB CTQG, 2002); James M. McCormick, <em>American Foreign Policy and Process</em> (7th ed., 2019); Iran Nuclear Agreement Review Act of 2015, Pub. L. No. 114–17; War Powers Resolution 1973; Constitution Annotated, Congressional Research Service.
+</div>
+
+</body>
+</html>
